@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ghulam-mustafa-ms.vercel.app/sitemap.xml
