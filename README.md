@@ -2,9 +2,9 @@
 
 **I build software for the people behind the counter.**
 
-Final-year BSc (Hons) Computing Systems student at Ulster University London, open to 2027 graduate software and backend roles. Python, FastAPI and PostgreSQL.
+I'm Ghulam Mustafa, a software developer in London working in Python, FastAPI and PostgreSQL. I'm a final-year BSc (Hons) Computing Systems student at Ulster University London, open to 2027 graduate software engineer and backend roles.
 
-I have two apps in real use by paying businesses: a stock and ordering app for a London restaurant, and a food-safety exam app in 11 languages. AI coding tools write a lot of my code. I own the requirements, design decisions, testing and security checks, and I test everything with the people who actually use it.
+I have two apps in real use: a stock and ordering app for a London restaurant, and an exam practice app in 11 languages. AI tools write a lot of the code in these apps. I own the requirements, design decisions, testing and security checks, and I test everything with the people who actually use it.
 
 Portfolio: [ghulam-mustafa-ms.vercel.app](https://ghulam-mustafa-ms.vercel.app) · LinkedIn: [ghulam-mustafa-41807b281](https://linkedin.com/in/ghulam-mustafa-41807b281) · Email: ghulammustafa99922@gmail.com
 
@@ -19,21 +19,21 @@ Staff used to spend 15 to 20 minutes after closing writing supplier orders by ha
 
 - Suggests order quantities from past orders and shows them beside the staff amounts
 - Manager approval, added after a cover shift nearly doubled an order
-- Food-safety records with inspection-ready PDF and Excel exports, plus phone reminders before supplier cut-offs
-- Security audit before release: server-side role checks, CSRF protection, hashed PINs, login lockout, strict Content Security Policy
+- Food-safety records with inspection-ready PDF and Excel exports
+- Security audit: server-side role checks, CSRF protection, hashed PINs, login lockout, strict Content Security Policy
 - 210 automated tests run on GitHub Actions for every change
 
 `Python` `FastAPI` `SQLAlchemy` `PostgreSQL (Neon)` `Vercel` `pytest`
 
 The repo is private because it's a client's system. Screenshots and a demo are on [my portfolio](https://ghulam-mustafa-ms.vercel.app).
 
-### Kartak · food-safety exam practice app
-*Client: a Saudi restaurant · Oct 2026 to present · in live use*
+### Multilingual exam practice app
+*Oct 2026 to present · in live use*
 
-A phone app that prepares food workers in Saudi Arabia for their health certificate exam, paid for by a Saudi restaurant for its staff.
+A phone app that helps workers practise for a work certification exam. Two workers who had each failed the exam twice paid for it themselves, and both passed.
 
 - Works in 11 languages, including right-to-left Arabic and Urdu, and offline after the first visit
-- Separate seller app that issues one-phone access codes and shows who is ready for the exam
+- Separate admin app that issues one-phone access codes and shows who is ready for the exam
 - Parameterised SQL, hashed admin password, secrets kept out of the code
 - 154 automated checks, including phone-sized browser tests in every language
 
